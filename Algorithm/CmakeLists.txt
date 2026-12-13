@@ -1,0 +1,19 @@
+# 把 Algorithm 下的源文件编译成静态库
+add_library(algorithm STATIC
+        algorithm_02.c
+        algorithm_02.c
+        algorithm_03.c
+        algorithm_03.h
+        algorithm_04.c
+        algorithm_04.h
+        base.c
+        base.h
+        algorithm_05.c
+        algorithm_05.h
+)
+
+# PUBLIC：不仅 algorithm 自己能用，链接它的目标（主程序）也能用
+# 这样 main.c 里直接 #include "algorithm_01.h" 即可
+target_include_directories(algorithm PUBLIC
+        ${CMAKE_CURRENT_SOURCE_DIR}
+)
