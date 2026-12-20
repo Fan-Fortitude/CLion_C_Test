@@ -1,15 +1,19 @@
 # 把 Algorithm 下的源文件编译成静态库
 add_library(algorithm STATIC
+        List/list.c
+        List/list.h
+        base/base.c
+        base/base.h
         algorithm_02.c
         algorithm_02.c
         algorithm_03.c
         algorithm_03.h
         algorithm_04.c
         algorithm_04.h
-        base.c
-        base.h
         algorithm_05.c
         algorithm_05.h
+        algorithm_06.c
+        algorithm_06.h
 )
 
 # PUBLIC：不仅 algorithm 自己能用，链接它的目标（主程序）也能用
